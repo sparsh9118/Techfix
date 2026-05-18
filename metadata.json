@@ -1,0 +1,6 @@
+{
+  "name": "TechSupport+",
+  "description": "A comprehensive platform connecting users with skilled technicians for electronic repairs and technical services, featuring an AI troubleshooting assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
